@@ -1,4 +1,4 @@
-# Claude Models: practical implementation
+# Claude Models implementation
 
 Five runnable Python tasks implement Anthropic SDK setup, tool use, stop-reason
 handling, a measured 100k-token document workflow, and a ten-prompt Claude /
