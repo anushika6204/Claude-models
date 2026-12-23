@@ -1,0 +1,1 @@
+{"event":"model_call","model":"claude-sonnet-4-20250514","operation":"messages.create","status":"success","vendor":"anthropic","source":"offline_fixture","system_parameter":"top_level"}
