@@ -1,0 +1,3 @@
+{"event":"stop_reason","reason":"end_turn","status":"accepted","task":"task3","source":"offline_fixture"}
+{"event":"stop_reason","reason":"max_tokens","status":"rejected","task":"task3","source":"offline_fixture"}
+{"event":"stop_reason","reason":"tool_use","status":"rejected","task":"task3","source":"offline_fixture"}
