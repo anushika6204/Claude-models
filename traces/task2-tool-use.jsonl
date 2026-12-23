@@ -1,0 +1,3 @@
+{"event":"tool_call","input_characters":14,"status":"success","tool_name":"word_count","tool_use_id":"fixture-tool-1","source":"offline_fixture"}
+{"event":"tool_round","hop":1,"result_count":1,"source":"offline_fixture"}
+{"event":"validated_output","character_count":18,"task":"task2","source":"offline_fixture"}
